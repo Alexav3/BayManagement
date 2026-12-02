@@ -12,8 +12,6 @@ function Reports() {
     "JOHNNY",
     "KANTANGA",
     "NANGYAALAI",
-    "OSCAR",
-    "JUAN",
     "ADIL",
     "KARWAN",
   ];
